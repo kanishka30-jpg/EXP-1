@@ -116,8 +116,8 @@ Substitute the observed values and verify that the algebraic sum of the voltage 
 According to KCL, **It = I1 + I2 + I3**.
 
 Substitute the observed values and verify that the total current entering the node is approximately equal to the sum of the branch currents.
+<img width="815" height="1594" alt="KCL calc(1)" src="https://github.com/user-attachments/assets/121423e5-15c5-482c-9b74-94524bd57459" />
 
-<img width="854" height="1598" alt="KCL calc(1)" src="https://github.com/user-attachments/assets/ddce790c-c7ba-471f-be8d-6e00e9b1a8c3" />
 <img width="1054" height="1599" alt="KCL calc(2)" src="https://github.com/user-attachments/assets/96d647d1-159a-4208-8a39-8654379b5e61" />
 
 
