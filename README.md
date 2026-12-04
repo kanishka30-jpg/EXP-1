@@ -1,8 +1,8 @@
 ## EXPERIMENT NO. 1 – VERIFICATION OF KIRCHHOFF'S LAWS
 
-| **Name:** |  | **Reg. No.:** |  |
+| **Name:** | M.Kanishka  | **Reg. No.:** | 26006227  |
 |---|---|---|---|
-| **Date:** | | **Batch / Section:** | |
+| **Date:** | 04-12-2026 | **Batch / Section:** | 26ODJ102 |
 
 ---
 
@@ -54,13 +54,15 @@ b. To verify Kirchhoff's Current Law (KCL) for the given circuit.
 
 ### A. KVL circuit diagram
 
-*[ Insert the KVL circuit diagram here ]*
+<img width="1600" height="987" alt="KVL diagram(ex 1)" src="https://github.com/user-attachments/assets/07705a7f-162a-4513-9dd6-56d9cbb5b12a" />
+
 
 **Figure 1:** KVL verification circuit
 
 ### B. KCL circuit diagram
 
-*[ Insert the KCL circuit diagram here ]*
+<img width="1600" height="1200" alt="KCL diagram(ex 1)" src="https://github.com/user-attachments/assets/e6a541bd-981c-4692-9067-23352b2a1ad7" />
+
 
 **Figure 2:** KCL verification circuit
 
@@ -86,15 +88,15 @@ Build the KVL and KCL circuits in Proteus using the same resistor values and sup
 
 | S. No. | Supply voltage Vs (V) | VR1 (V) | VR2 (V) | VR3 (V) | VR1 + VR2 + VR3 (V) |
 |:---:|:---:|:---:|:---:|:---:|:---:|
-| Theoritical |  |  |  | | |
-| Practical | | | | | |
+| Theoritical | 100 | 16.5 | 27.5 | 55 | 99V |
+| Practical | 100 | 16.7 | 27.8 | 55.6 | 100.1V |
 
 ### B. KCL – Current measurements
 
 | S. No. | Supply voltage Vs (V) | Total current It (A) | Branch current I1 (A) | Branch current I2 (A) | Branch current I3 (A) | I1 + I2 + I3 (A) |
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| Theoritical | | | | | | |
-| Practical | | | | | | |
+| Theoritical | 1.579 | 1.052 | 0.526 | 52.63 | 0.473 | 1.052A |
+| Practical | 1.58 | 1.05 | 0.53 | 52.6 | 0.467 | 1.05A |
 
 ## CALCULATIONS
 
